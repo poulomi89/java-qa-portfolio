@@ -12,7 +12,7 @@ public class DefectSeverity {
 	public static void main(String[] args) {
 		System.out.println("=== Defect Severity Report ===");
 //Severities data
-		//String[] severities = {"Critical", "Major", "Critical", "Minor", "Major", "Critical", "Trivial", "Minor", "Major"};
+		
 		String[] severities = {"Major", "Major", "Major", "Critical", "Minor"};
         severityCount(severities);
         mostFrequentseverity(severities);
