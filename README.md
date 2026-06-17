@@ -1,8 +1,8 @@
 # Java QA Portfolio
 
 Java programs demonstrating QA domain logic, written 
-during my career upskilling journey toward Senior QA 
-Analyst / SDET roles.
+during my upskilling journey to strengthen technical 
+depth for quality assurance roles.
 
 ## Programs
 
@@ -19,6 +19,6 @@ generates a release recommendation.
 
 ## About
 Author: Poulomi Mukherjee
-Background: QA Professional transitioning into Senior QA Analyst / 
-SDET roles, building hands-on Java and automation skills 
-through structured practice.
+Background: QA Professional building hands-on Java and 
+automation skills through structured practice to 
+strengthen technical depth for quality assurance roles.
